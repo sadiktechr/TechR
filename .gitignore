@@ -1,1 +1,57 @@
-Nothing should be ignored since only a single PHP source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts
+build/
+dist/
+*.min.js
+*.min.css
+*.map
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Testing
+.coverage
+htmlcov/
+coverage/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+*.egg
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# System
+*.tmp
+*.temp
+.DS_Store
+```
